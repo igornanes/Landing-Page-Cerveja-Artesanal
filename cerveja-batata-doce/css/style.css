@@ -115,6 +115,15 @@ section {
     #0a0603;
 }
 
+@media (max-width: 768px) {
+  .hero {
+    background:
+      linear-gradient(180deg, rgba(10, 6, 3, .82) 0%, rgba(10, 6, 3, .68) 60%, rgba(10, 6, 3, .88) 100%),
+      url(../images/hero.jpg) 65% center / cover no-repeat,
+      #0a0603;
+  }
+}
+
 .hero .wrap {
   padding-block: 4rem;
 }
